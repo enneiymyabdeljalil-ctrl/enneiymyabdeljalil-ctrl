@@ -2,43 +2,47 @@
   <a href="https://github.com/enneiymyabdeljalil-ctrl">
     <img src="./cards/hero.svg" width="100%" alt="Abdeljalil Enneiymy — Full-Stack Development Student" />
   </a>
-  <img src="./cards/status.svg" width="100%" alt="Student developer at OFPPT in Morocco, learning by building" />
-  <img src="./cards/focus.svg" width="100%" alt="Current focus: React, Redux, JavaScript, PHP, MySQL, SQL and MongoDB" />
-  <img src="./cards/stack.svg" width="100%" alt="Technologies and tools I am practicing: HTML, CSS, JavaScript, React, Redux, PHP, MySQL, MongoDB, Git and GitHub" />
+  <p><strong>Full-Stack Development Student · OFPPT · Morocco</strong></p>
+  <img src="./cards/status.svg" width="100%" alt="Student developer learning through practical projects" />
+  <img src="./cards/focus.svg" width="100%" alt="Current focus: React, Redux, JavaScript, PHP, MySQL and MongoDB" />
+  <img src="./cards/stack.svg" width="100%" alt="Technologies currently being practiced" />
 </div>
 
-## Selected projects
+## About
 
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/enneiymyabdeljalil-ctrl/React_2">
-        <img src="./cards/project-react.svg" width="100%" alt="React 2 coursework and hands-on exercises" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/enneiymyabdeljalil-ctrl/DATABASE_SQL-">
-        <img src="./cards/project-sql.svg" width="100%" alt="SQL database exercises and query practice" />
-      </a>
-    </td>
-  </tr>
-</table>
+I am a Development Digital student at OFPPT, focused on building a strong foundation in web development and software engineering.
 
-## GitHub activity
+I learn by creating practical projects, solving programming exercises, and improving my understanding of frontend development, state management, and databases.
 
-<div align="center">
-  <img src="./cards/activity.svg" width="100%" alt="GitHub contribution activity over the last 12 months" />
-  <img src="./cards/contributions.svg" width="100%" alt="GitHub contribution heatmap for the last 365 days" />
-</div>
+## Current learning focus
+
+- **Frontend:** HTML, CSS, JavaScript and React
+- **State management:** Redux
+- **Backend and databases:** PHP, MySQL and MongoDB
+- **Tools:** Git, GitHub, VS Code and npm
+
+## Selected work
+
+| Repository | What you will find |
+|---|---|
+| [React & Redux Coursework](https://github.com/enneiymyabdeljalil-ctrl/React_2) | React exercises and Redux practical work, organized into separate branches |
+| [SQL & Database Coursework](https://github.com/enneiymyabdeljalil-ctrl/DATABASE_SQL-) | Database course materials, MySQL exercises, revision notes and practice files |
+| [Personal Budget & Expense Tracker](https://github.com/enneiymyabdeljalil-ctrl/Tp8) | A React application with budget entry, expense entry, an expense table and summary cards |
+
+### React coursework branch guide
+
+The [React & Redux repository](https://github.com/enneiymyabdeljalil-ctrl/React_2) keeps each exercise in its own branch:
+
+- React practice: `react-counter`, `react-0`, `react-2`, `tp1-react` to `tp5-react`
+- Redux practice: `tp6-redux`, `tp7-redux`, `tp8-redux`
+- Forms: `formulaire`
+
+## Connect
 
 <p align="center">
-  <a href="https://github.com/enneiymyabdeljalil-ctrl">GitHub</a>
-  &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/abde-ljalil-enneiymy-38795840a">LinkedIn</a>
   &nbsp;·&nbsp;
-  <a href="mailto:enneiymeabdeljalil@gmail.com">Email</a>
+  <a href="https://github.com/enneiymyabdeljalil-ctrl">GitHub</a>
 </p>
 
-<p align="center">
-  <sub>Custom SVG cards · GitHub Actions · Motion respects reduced-motion preferences</sub>
-</p>
+<p align="center"><sub>Learning by building, one project at a time.</sub></p>
