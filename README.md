@@ -1,60 +1,65 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./cards/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./cards/hero-light.svg" />
-    <img src="./cards/hero-light.svg" width="100%" alt="Abdeljalil Enneiymy — Full-Stack Development Student" />
-  </picture>
 
-  <p>
-    <a href="https://github.com/enneiymyabdeljalil-ctrl?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-24292f?style=for-the-badge&logo=github" alt="GitHub projects" /></a>
-    <a href="https://www.linkedin.com/in/abde-ljalil-enneiymy-38795840a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
-    <img src="https://img.shields.io/badge/Location-T%C3%A9touan%2C%20Morocco-0f766e?style=for-the-badge" alt="Tétouan, Morocco" />
-  </p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-night.svg" />
+  <img src="./assets/hero-day.svg" width="100%" alt="" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/marquee-night.svg" />
+  <img src="./assets/marquee-day.svg" width="100%" alt="" />
+</picture>
+
+<a href="https://www.linkedin.com/in/abde-ljalil-enneiymy-38795840a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+<a href="https://github.com/enneiymyabdeljalil-ctrl?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-24292f?style=for-the-badge&logo=github" alt="GitHub" /></a>
+<img src="https://img.shields.io/badge/Location-T%C3%A9touan%2C%20Morocco-0f766e?style=for-the-badge" alt="Tétouan, Morocco" />
+
 </div>
 
-## About
+## `$ whoami`
 
-I am a **Full-Stack Development student at OFPPT – ISMO Tétouan**. I enjoy building web applications, solving programming problems, and learning by creating practical projects.
+```bash
+abdeljalil_enneiymy  # Full-Stack Development student · OFPPT - ISMO Tétouan
+# I build web apps, solve problems and learn by making practical projects.
+# Currently looking for an internship.
+```
 
-My current goal is to strengthen my development skills and gain professional experience through an internship.
+## `$ ./skills --progress`
 
-## Current focus
+<div align="center">
 
-- **Frontend:** HTML, CSS, JavaScript, React.js and Redux
-- **Backend:** PHP
-- **Databases:** MySQL and MongoDB
-- **Tools:** Git and GitHub
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-night.svg" />
+  <img src="./assets/skills-day.svg" width="100%" alt="" />
+</picture>
 
-## Featured repositories
+</div>
 
-| Repository | Focus | What it contains |
-|---|---|---|
-| [React & Redux Coursework](https://github.com/enneiymyabdeljalil-ctrl/React_2) | React · Redux | Practical works organized by branch, including [TP9 – Football Manager](https://github.com/enneiymyabdeljalil-ctrl/React_2/tree/tp9-redux) |
-| [SQL & Database Coursework](https://github.com/enneiymyabdeljalil-ctrl/DATABASE_SQL-) | SQL · MySQL | Database exercises and study materials |
-| [Personal Budget App – TP8](https://github.com/enneiymyabdeljalil-ctrl/Tp8) | React | Budget and expense tracking practice |
-| [PHP Coursework](https://github.com/enneiymyabdeljalil-ctrl/PHP) | PHP | PHP learning exercises and practice |
-| [Student Orientation Platform](https://github.com/enneiymyabdeljalil-ctrl/Project-Orientation-Scolaire) | Web development | Academic team project (private repository) |
+## `$ ls repos/`
 
-## React & Redux learning path
+| Repository | What it contains |
+|---|---|
+| [react-redux-coursework](https://github.com/enneiymyabdeljalil-ctrl/react-redux-coursework) | React and Redux practical works, one project per branch (TP7, TP8, TP9...) |
+| [DATABASE_SQL-](https://github.com/enneiymyabdeljalil-ctrl/DATABASE_SQL-) | SQL and MySQL exercises |
+| [PHP](https://github.com/enneiymyabdeljalil-ctrl/PHP) | PHP learning exercises |
 
-The [React_2 repository](https://github.com/enneiymyabdeljalil-ctrl/React_2) keeps practical works in separate branches:
+## `$ cat certifications.txt`
 
-- **React:** `react-counter`, `react-0`, `react-2`, `tp1-react` to `tp5-react`, `formulaire`
-- **Redux:** `tp6-redux`, `tp7-redux`, `tp8-redux`, `tp9-redux`
+```text
+[IBM SkillsBuild]  Artificial Intelligence Fundamentals   (November 2026)
+[HP LIFE]          AI for Business Professionals
+```
 
-[Open the TP9 project →](https://github.com/enneiymyabdeljalil-ctrl/React_2/tree/tp9-redux)
+<div align="center">
 
-## Certifications
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/marquee-night.svg" />
+  <img src="./assets/marquee-day.svg" width="100%" alt="" />
+</picture>
 
-- **IBM SkillsBuild** — Artificial Intelligence Fundamentals (November 2026)
-- **HP LIFE** — AI for Business Professionals
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-night.svg" />
+  <img src="./assets/footer-day.svg" width="100%" alt="" />
+</picture>
 
-## Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/abde-ljalil-enneiymy-38795840a/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/enneiymyabdeljalil-ctrl">GitHub</a>
-</p>
-
-<p align="center"><sub>Learning by building · Improving through practice · Open to internship opportunities</sub></p>
+</div>
