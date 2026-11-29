@@ -35,6 +35,28 @@ abdeljalil_enneiymy  # Full-Stack Development student · OFPPT - ISMO Tétouan
 
 </div>
 
+## `$ stack --orbit`
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/orbit-night.svg" />
+  <img src="./assets/orbit-day.svg" width="100%" alt="" />
+</picture>
+
+</div>
+
+## `$ git log --learning-path`
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/timeline-night.svg" />
+  <img src="./assets/timeline-day.svg" width="100%" alt="" />
+</picture>
+
+</div>
+
 ## `$ ls repos/`
 
 | Repository | What it contains |
