@@ -57,6 +57,15 @@ abdeljalil_enneiymy  # Full-Stack Development student · OFPPT - ISMO Tétouan
 
 </div>
 
+## `$ ./snake --eat contributions`
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enneiymyabdeljalil-ctrl/enneiymyabdeljalil-ctrl/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/enneiymyabdeljalil-ctrl/enneiymyabdeljalil-ctrl/output/github-snake.svg" width="100%" alt="Contribution snake" />
+</picture>
+</div>
+
 ## `$ ls repos/`
 
 | Repository | What it contains |
